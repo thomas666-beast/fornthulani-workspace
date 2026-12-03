@@ -1,11 +1,13 @@
 [package]
 name = "fornthulani-plugin-jobs"
 version = "0.1.0"
-edition = "2024"
-rust-version = "1.89"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
 description = "Database-backed background jobs, queues, retries, batches and scheduling for the fornthulani micro HTTP framework."
-license = "MIT OR Apache-2.0"
-repository = "https://github.com/thomas666-beast/fornthulani-plugin-jobs"
+readme = "README.md"
 keywords = ["fornthulani", "jobs", "queue", "scheduler", "plugin"]
 categories = ["web-programming::http-server", "asynchronous"]
 
@@ -16,6 +18,6 @@ postgres = ["fornthulani-plugin-orm/postgres"]
 mysql = ["fornthulani-plugin-orm/mysql"]
 
 [dependencies]
-fornthulani-plugin-orm = { path = "../fornthulani-plugin-orm", version = "0.4", default-features = false }
-serde = { version = "1", features = ["derive"] }
-serde_json = "1"
+fornthulani-plugin-orm.workspace = true
+serde.workspace = true
+serde_json.workspace = true

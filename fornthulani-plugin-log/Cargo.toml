@@ -1,19 +1,21 @@
 [package]
 name = "fornthulani-plugin-log"
 version = "0.1.0"
-edition = "2024"
-rust-version = "1.89"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
 description = "Laravel-style logging for the fornthulani micro HTTP framework: app.log + named channels."
-license = "MIT OR Apache-2.0"
-repository = "https://github.com/thomas666-beast/fornthulani-plugin-log"
+readme = "README.md"
 keywords = ["fornthulani", "log", "logging", "http"]
 categories = ["web-programming::http-server", "development-tools::debugging"]
 
 [dependencies]
-fornthulani = { path = "../fornthulani", version = "0.2.0" }
-serde = { version = "1", features = ["derive"] }
-serde_json = "1"
+fornthulani.workspace = true
+serde.workspace = true
+serde_json.workspace = true
 
 [dev-dependencies]
-reqwest = { version = "0.12", features = ["blocking"] }
-tempfile = "3"
+reqwest.workspace = true
+tempfile.workspace = true

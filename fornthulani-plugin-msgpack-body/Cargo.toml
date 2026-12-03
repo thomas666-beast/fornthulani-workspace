@@ -1,18 +1,20 @@
 [package]
 name = "fornthulani-plugin-msgpack-body"
 version = "0.1.0"
-edition = "2024"
-rust-version = "1.89"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
 description = "MessagePack body parsing plugin for the fornthulani micro HTTP framework."
-license = "MIT OR Apache-2.0"
-repository = "https://github.com/thomas666-beast/fornthulani-plugin-msgpack-body"
+readme = "README.md"
 keywords = ["fornthulani", "msgpack", "plugin", "http"]
 categories = ["web-programming::http-server"]
 
 [dependencies]
-fornthulani = { path = "../fornthulani", version = "0.2" }
-serde = { version = "1", features = ["derive"] }
-rmp-serde = "1"
+fornthulani.workspace = true
+serde.workspace = true
+rmp-serde.workspace = true
 
 [dev-dependencies]
-reqwest = { version = "0.12", features = ["blocking", "json"] }
+reqwest.workspace = true

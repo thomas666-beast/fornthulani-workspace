@@ -1,21 +1,22 @@
 [package]
 name = "fornthulani"
 version = "0.2.0"
-edition = "2024"
-rust-version = "1.89"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
 description = "A micro HTTP framework that responds with JSON, MessagePack, or streamed file downloads. Built from scratch on std::net."
-license = "MIT OR Apache-2.0"
-repository = "https://github.com/thomas666-beast/fornthulani"
+readme = "README.md"
 keywords = ["http", "server", "json", "msgpack", "micro"]
 categories = ["web-programming::http-server"]
 
 [dependencies]
-serde = { version = "1", features = ["derive"] }
-serde_json = "1"
-rmp-serde = "1"
-mime_guess = "2"
+serde.workspace = true
+serde_json.workspace = true
+rmp-serde.workspace = true
+mime_guess.workspace = true
 
 [dev-dependencies]
-reqwest = { version = "0.12", features = ["blocking", "json"] }
-tempfile = "3"
-
+reqwest.workspace = true
+tempfile.workspace = true

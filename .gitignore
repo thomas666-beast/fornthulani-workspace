@@ -47,3 +47,4 @@ fornthulani.local.toml
 *~
 .DS_Store
 Thumbs.db
+Cargo.lock

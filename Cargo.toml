@@ -13,3 +13,28 @@ members = [
     "fornthulani-plugin-policy",
     "fornthulani-plugin-validate",
 ]
+exclude = ["examples/taskboard"]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.89"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/thomas666-beast/fornthulani"
+authors = ["Your Name <you@example.com>"]
+
+[workspace.dependencies]
+# Internal crates (path for local builds, version for publishing)
+fornthulani = { path = "fornthulani", version = "0.2" }
+fornthulani-plugin-orm = { path = "fornthulani-plugin-orm", version = "0.4", default-features = false }
+fornthulani-plugin-validate = { path = "fornthulani-plugin-validate", version = "0.1" }
+
+# External crates shared by several members
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rmp-serde = "1"
+mime_guess = "2"
+tempfile = "3"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json"] }
+base64 = "0.22"
+getrandom = "0.2"
+argon2 = { version = "0.5", features = ["std"] }

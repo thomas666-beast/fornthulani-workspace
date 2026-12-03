@@ -1,11 +1,13 @@
 [package]
 name = "fornthulani-gen"
 version = "0.7.0"
-edition = "2024"
-rust-version = "1.89"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
 description = "Project generator for the fornthulani micro HTTP framework."
-license = "MIT OR Apache-2.0"
-repository = "https://github.com/thomas666-beast/fornthulani-gen"
+readme = "README.md"
 keywords = ["fornthulani", "scaffold", "generate"]
 categories = ["command-line-utilities", "development-tools"]
 
