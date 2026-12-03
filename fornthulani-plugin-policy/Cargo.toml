@@ -1,0 +1,13 @@
+[package]
+name = "fornthulani-plugin-policy"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Laravel-style authorization (Gates and Policies) for the fornthulani micro HTTP framework. Deny by default."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/thomas666-beast/fornthulani-plugin-policy"
+keywords = ["fornthulani", "authorization", "policy", "gate", "rbac"]
+categories = ["web-programming::http-server", "authentication"]
+
+[dependencies]
+fornthulani = { path = "../fornthulani", version = "0.2.0" }

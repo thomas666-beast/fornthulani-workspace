@@ -1,0 +1,49 @@
+# ── Rust / Cargo ──────────────────────────────────────────
+# Build output (every crate, including examples/taskboard)
+target/
+debug/
+
+# rustfmt backups and Windows debug symbols
+**/*.rs.bk
+*.pdb
+
+# ── Cargo.lock ────────────────────────────────────────────
+# Library crates: ignore their lockfiles. Only the binaries keep one.
+/fornthulani/Cargo.lock
+/fornthulani-plugin-*/Cargo.lock
+/fornthulani-gen/Cargo.lock
+
+# ── Runtime files ─────────────────────────────────────────
+# Log files written by fornthulani-plugin-log
+*.log
+storage/logs/*
+!storage/logs/.gitkeep
+
+# Local databases (SQLite)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ── Secrets and local config ──────────────────────────────
+.env
+.env.*
+!.env.example
+fornthulani.local.toml
+*.pem
+*.key
+
+# ── Generated docs ────────────────────────────────────────
+# Remove this line if you want to commit the PDF
+*.pdf
+
+# ── Editors and OS ────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

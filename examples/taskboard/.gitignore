@@ -1,0 +1,6 @@
+/target
+/storage/logs/*.log
+.env
+*.db
+*.db-wal
+*.db-shm

@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+members = [
+    "fornthulani",
+    "fornthulani-gen",
+    "fornthulani-plugin-auth",
+    "fornthulani-plugin-cors",
+    "fornthulani-plugin-jobs",
+    "fornthulani-plugin-json-body",
+    "fornthulani-plugin-log",
+    "fornthulani-plugin-msgpack-body",
+    "fornthulani-plugin-orm",
+    "fornthulani-plugin-policy",
+    "fornthulani-plugin-validate",
+]

@@ -1,0 +1,26 @@
+[package]
+name = "taskboard"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+
+[dependencies]
+fornthulani = { path = "../../fornthulani" }
+fornthulani-plugin-log = { path = "../../fornthulani-plugin-log" }
+fornthulani-plugin-cors = { path = "../../fornthulani-plugin-cors" }
+fornthulani-plugin-json-body = { path = "../../fornthulani-plugin-json-body" }
+fornthulani-plugin-orm = { path = "../../fornthulani-plugin-orm", features = ["sqlite", "validation"], default-features = false }
+fornthulani-plugin-jobs = { path = "../../fornthulani-plugin-jobs", features = ["sqlite"], default-features = false }
+fornthulani-plugin-policy = { path = "../../fornthulani-plugin-policy" }
+fornthulani-plugin-validate = { path = "../../fornthulani-plugin-validate" }
+fornthulani-plugin-auth = { path = "../../fornthulani-plugin-auth" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+
+[profile.release]
+overflow-checks = true
+panic = "unwind"
+
+# Standalone example: not a member of the framework workspace.
+[workspace]

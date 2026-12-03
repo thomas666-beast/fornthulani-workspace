@@ -1,0 +1,57 @@
+# Application settings. No secrets here: they live in `.env`
+# (gitignored) or in real environment variables, which always win.
+
+[server]
+host = "127.0.0.1"
+port = 8080
+production = false        # or APP_ENV=production
+max_body_bytes = 1048576
+
+[logging]
+app_log = "storage/logs/app.log"
+to_stdout = true
+
+[[logging.channels]]
+name = "auth"
+path = "storage/logs/auth.log"
+mirror_to_app = true
+
+[[logging.channels]]
+name = "reminders"
+path = "storage/logs/reminders.log"
+mirror_to_app = true
+
+[[logging.channels]]
+name = "db"
+path = "storage/logs/db.log"
+mirror_to_app = true
+
+[cors]
+# Browser origins allowed to call this API, e.g. ["https://app.example.com"].
+# Empty = CORS off (server-to-server / mobile only). "*" = any origin,
+# which never sends credentials. Override with CORS_ALLOWED_ORIGINS=a,b
+allowed_origins = []
+
+[database]
+# "sqlite", "postgres" or "mysql" (MySQL 8+ / MariaDB 10.5+)
+driver = "sqlite"
+url = "app.db"
+max_connections = 10
+statement_timeout_ms = 5000
+
+[auth]
+issuer = "app"
+audience = "app-api"
+token_ttl_secs = 900
+rate_per_minute = 300
+login_rate_per_minute = 5
+
+[jobs]
+# Background jobs live in the same database (tables `jobs`, `job_batches`).
+# Every key can be overridden with JOBS_<KEY>, e.g. JOBS_MAX_CONCURRENCY=8
+default_queue = "default"
+poll_interval_ms = 500        # sleep when no job is ready
+max_concurrency = 4           # worker threads for `queue:work`
+default_max_attempts = 3
+default_timeout_secs = 60
+schedule_enabled = true
